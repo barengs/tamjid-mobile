@@ -129,7 +129,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                     SizedBox(width: 6),
                     Text(
-                      'MOBILE E-PANYEPPEN',
+                      'Baitul Maal Santri',
                       style: TextStyle(
                         fontSize: 11,
                         fontWeight: FontWeight.w800,
@@ -156,7 +156,7 @@ class _LoginScreenState extends State<LoginScreen> {
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 24),
                 child: Text(
-                  'Sistem Terpadu Layanan Kasir & Konsumsi Santri',
+                  'Sistem Layanan Transaksi Pesantren',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 13,
