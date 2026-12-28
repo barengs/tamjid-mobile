@@ -91,6 +91,7 @@ class _LoginScreenState extends State<LoginScreen> {
               Container(
                 width: 96,
                 height: 96,
+                padding: const EdgeInsets.all(10),
                 decoration: BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.circular(24),
@@ -103,8 +104,8 @@ class _LoginScreenState extends State<LoginScreen> {
                   ],
                 ),
                 child: ClipRRect(
-                  borderRadius: BorderRadius.circular(24),
-                  child: Image.asset('assets/logo.png', fit: BoxFit.cover),
+                  borderRadius: BorderRadius.circular(14),
+                  child: Image.asset('assets/logo.png', fit: BoxFit.contain),
                 ),
               ),
               const SizedBox(height: 16),

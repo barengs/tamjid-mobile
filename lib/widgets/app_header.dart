@@ -29,6 +29,7 @@ class AppHeader extends StatelessWidget {
           Container(
             width: 38,
             height: 38,
+            padding: const EdgeInsets.all(3.5),
             clipBehavior: Clip.antiAlias,
             decoration: BoxDecoration(
               color: Colors.white,
@@ -47,7 +48,7 @@ class AppHeader extends StatelessWidget {
             ),
             child: Image.asset(
               'assets/logo.png',
-              fit: BoxFit.cover,
+              fit: BoxFit.contain,
             ),
           ),
           const SizedBox(width: 10),
