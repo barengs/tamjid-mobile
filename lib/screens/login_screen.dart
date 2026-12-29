@@ -108,7 +108,19 @@ class _LoginScreenState extends State<LoginScreen> {
                   child: Image.asset('assets/logo.png', fit: BoxFit.contain),
                 ),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 14),
+
+              // 1b. Ecosystem Label
+              const Text(
+                'Mobile E-Panyeppen',
+                style: TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w700,
+                  color: Color(0xFF0D5C3A),
+                  letterSpacing: 0.4,
+                ),
+              ),
+              const SizedBox(height: 8),
 
               // 2. Official Badge
               Container(
